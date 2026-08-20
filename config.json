@@ -1,12 +1,12 @@
 {
-	"token": "token",
+	"token": "MTM4ODY5MTU1NDEzMDA3MTY3Mg.GmlCdg.tC6KAPCmwreUNgGnhszJUmwvGYSLwt_nIM7OKI",
 	"on_alt": false,
-	"reedem_token": "token",
+	"reedem_token": "MTM4ODY5MTU1NDEzMDA3MTY3Mg.GmlCdg.tC6KAPCmwreUNgGnhszJUmwvGYSLwt_nIM7OKI",
 	"webhook_notification": true,
 	"sound_notification": true,
-	"webhook": "",
+	"webhook": "https://discord.com/api/webhooks/1540052129241112656/07KJ4FMWMHJ1QausWs2jCTr0oGHrjT65cY3EAX7wGbKIFtkMbAPeJJlcCpb7GEaP0zmW",
 	"delay_enabled": true,
-	"delay": 5,
+	"delay": 25,
 	"nitro_sniper": true,
 	"giveaway_sniper": true,
 	"bot_list": [
